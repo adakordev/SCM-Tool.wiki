@@ -28,7 +28,7 @@ Auf diesem Weg gelangt ihr sofort in den SAP Auftrag. (oder Delivery, solltet ih
 
 Selektiert ihr ein Material in Spalte „G“ und drückt MD04, MMBE, oder MM03, öffnet sich diese Transaktion für den jeweiligen Artikel, usw.
 
-![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/3636fdec-872b-41f6-8335-151bcb0d9cd8)
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/f448876b-2054-47b2-a06f-9705cb71ae98)
 
 
 [Home](https://github.com/adakordev/SCM-Tool/wiki)
