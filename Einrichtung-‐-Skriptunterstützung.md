@@ -1,8 +1,4 @@
-Damit die Makros richtig arbeiten können müssen für neue Kollegen in einigen Transaktionen die Layouts angepasst werden. 
-Bitte einen Kollegen dazu befragen.
-
-
-Bei neuen Nutzern muss auch eine SAP Meldung ausgeschaltet werden, welche jedes Mal unnötigerweise aufploppt, wenn ein Makro gestartet wird.
+Bei neuen Nutzern muss eine SAP Meldung ausgeschaltet werden, welche jedes Mal unnötigerweise aufploppt, wenn ein Makro gestartet wird.
 
 
 Zunächst den Button ganz rechts mit den Zahnrädern/ Einstellungen drücken. Auch wenn es bei euch ggf. anders aussieht, z.B. ein Button der rot, grün, blau ist, es ist der Button ganz rechts in der Leiste.
