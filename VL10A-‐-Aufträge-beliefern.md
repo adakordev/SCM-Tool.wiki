@@ -1,8 +1,8 @@
-Mit dem Button VL10A hast du die Möglichkeit Aufträge direkt aus dem Tool zu beliefern, ohne ins SAP zu müssen.
+Mit dem Button VL10A besteht die Möglichkeit Aufträge direkt aus dem Tool zu beliefern, ohne ins SAP zu müssen.
 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/5afea92c-df42-44c5-89de-787b4fae1d43)
 
-Du selektierst einfach die entsprechenden Zellen in der Spalte „A“ auf Tabellenblatt AuftragsListe und drückst VL10A
+Es werden einfach einfach die entsprechenden Zellen mit Auftragsnummern in der Spalte „A“ auf Tabellenblatt AuftragsListe selektiert und im Anschluss VL10A gedrückt.
 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/0bb8d90e-dc56-40ed-9929-200d55de0afa)
 
@@ -14,9 +14,9 @@ Ein weiteres Beispiel zum Verständnis:
 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/5264544c-0469-491f-846c-9b5cae3265b1)
 
-Soweit ich mich erinnere, funktioniert das SAP interne VL10A Auftragsbasiert, nicht Positionsbasiert.
+Das SAP interne VL10A funktioniert Auftragsbasiert, nicht Positionsbasiert.
 
-Wenn ihr also den Auftrag in Zelle A2 markiert habt und VL10A drückt, dann beachtet bitte, dass, soweit ich mich erinnere, alle Positionen des Auftrags beliefert werden.  Position in Zeile 3 wird auch beliefert, auch wenn nur Zeile 2 markiert ist, da es sich um den gleichen Auftrag handelt. (-> Auftragsbasiert, nicht Positionsbasiert)
+Wenn ihr also den Auftrag in Zelle A2 markiert habt und VL10A drückt, dann beachtet bitte, dass alle Positionen des Auftrags beliefert werden.  Position in Zeile 3 wird auch beliefert, auch wenn nur Zeile 2 markiert ist, da es sich um den gleichen Auftrag handelt. (-> Auftragsbasiert, nicht Positionsbasiert)
 
 Möchtet ihr wie unter Punkt 1 beschrieben mehrere Aufträge zusammen versenden, aber das Lieferdatum ist noch unterschiedlich, kann das Datum per SCM Tool für entsprechende Positionen angeglichen werden. Siehe das Drop Down Menü bei Multi.
 
