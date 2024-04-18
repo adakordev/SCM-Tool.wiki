@@ -10,7 +10,7 @@ Zunächst den Button ganz rechts mit den Zahnrädern/ Einstellungen drücken. Au
 Den ersten Eintrag Optionen wählen.
 
  
-![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/4ea1bf61-1980-405b-aba7-611521472304)
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/bb5466a4-023d-4a20-aef2-f4e0e2c7d15f)
 
 
 
