@@ -6,7 +6,7 @@ Es werden einfach einfach die entsprechenden Zellen mit Auftragsnummern in der S
 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/0bb8d90e-dc56-40ed-9929-200d55de0afa)
 
-Wichtig ist zu beachten, dass die selektierten Positionen alle das gleiche Lieferdatum haben müssen, damit alle selektierten Aufträge mitgenommen werden.
+Wichtig ist zu beachten, dass die selektierten Positionen alle das gleiche Lieferdatum aufweisen müssen, damit alle selektierten Aufträge mitgenommen werden.
 
 Es können entweder nur 1 Auftrag selektiert und per Button VL10A werden, oder viele. Es wurden auch schon weit über 50 Aufträge selektiert und per VL10A Makro versendet, etc.
 
