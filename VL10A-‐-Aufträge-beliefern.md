@@ -16,7 +16,7 @@ Ein weiteres Beispiel zum Verständnis:
 
 Das SAP interne VL10A funktioniert Auftragsbasiert, nicht Positionsbasiert.
 
-Wenn ihr also den Auftrag in Zelle A2 markiert habt und VL10A drückt, dann beachtet bitte, dass alle Positionen des Auftrags beliefert werden.  Position in Zeile 3 wird auch beliefert, auch wenn nur Zeile 2 markiert ist, da es sich um den gleichen Auftrag handelt. (-> Auftragsbasiert, nicht Positionsbasiert)
+Wenn der Auftrag in Zelle A2 markiert und VL10A gedrückt wurde, sollte beachtet werden, dass alle Positionen des Auftrags beliefert werden. Die nicht selektierte Position in Zeile 3 wird auch beliefert, auch wenn nur Zeile 2 selektiert ist, da es sich um den gleichen Auftrag handelt. *(-> Auftragsbasiert, nicht Positionsbasiert)* <br><br>
 
 Möchtet ihr wie oben beschrieben mehrere Aufträge zusammen versenden, aber das Lieferdatum ist noch unterschiedlich, kann das Datum per SCM Tool für entsprechende Positionen angeglichen werden. 
 
