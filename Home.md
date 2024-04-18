@@ -6,3 +6,5 @@ Diese Liste ist nur ein kleiner Auszug der tatsächlich verfügbaren Makros im S
 
 
 [Einrichtung - Skriptunterstützung](https://github.com/adakordev/SCM-Tool/wiki/Einrichtung-%E2%80%90-Skriptunterst%C3%BCtzung)
+[StockCheck ‐ Bestandsprüfung](https://github.com/adakordev/SCM-Tool/wiki/StockCheck-%E2%80%90-Bestandspr%C3%BCfung)
+[VL10A ‐ Aufträge beliefern](https://github.com/adakordev/SCM-Tool/wiki/VL10A-%E2%80%90-Auftr%C3%A4ge-beliefern)
