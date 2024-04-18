@@ -34,3 +34,6 @@ Sollte der Bestand für einen Artikel in Spalte „L“ geringer sein als der Be
 
 
 Liefert ihr nun zum Beispiel Positionen aus, beachtet bitte, dass sich in diesem Fall natürlich die auf Lager verfügbaren Mengen und die Bedarfsmengen geändert haben. Das wird dann sichtbar, wenn ihr nochmals einen StockCheck laufen lässt.
+
+
+[Home](https://github.com/adakordev/SCM-Tool/wiki)
