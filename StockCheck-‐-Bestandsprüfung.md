@@ -6,7 +6,7 @@ In diesem Beispiel wurde eine **O**pen **O**rders Liste für VESTEL White gezoge
 <br>
 
 Wird auf den **${\color{yellow}DropDown}$** Button gedrückt, sehen wir alle Läger, welche sich in der gezogenen OO *(Open Orders)* Liste befinden. Wir wählen mit einem Klick in diesem Beispiel 1400 / 1000 aus. (1400 = Lager / 1000 = Werk)
-Oder ein anderes Lager aus der Liste. <br>
+Oder ein anderes Lager aus der Liste. <br><br>
 Es ist auch möglich an anderes Lager per Hand einzufügen, solange folgende Syntax beachtet wird.: #### / ####
 
  
