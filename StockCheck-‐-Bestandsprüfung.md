@@ -1,9 +1,9 @@
 
-Nachdem eine Open Orders Liste gezogen wurde, möchten wir in Erfahrung bringen, welche Artikel dieser AuftragsListe auf Lager und somit lieferbar sind sowie welche nicht.
-Mit Hilfe des Tools können wir alle Artikel der Liste auf Verfügbarkeit in einem bestimmten Lager prüfen. Vergleichsweise sehr schnell.
-
+Nachdem eine Open Orders Liste gezogen wurde, möchten wir in Erfahrung bringen, welche Artikel dieser AuftragsListe auf Lager und somit lieferbar sind sowie welche nicht. Mit Hilfe des Tools können wir alle Artikel der Liste sehr schnell auf Verfügbarkeit in einem bestimmten Lager prüfen.
+<br><br>
 
 In diesem Beispiel wurde eine **O**pen **O**rders Liste für VESTEL White gezogen.
+<br>
 
 Wird auf den **DropDown** Button gedrückt, sehen wir alle Läger, welche sich in der gezogenen OO Liste befinden. Wir wählen mit einem Klick in diesem Beispiel 1400 / 1000 aus. (Lager 1400 / Werk 1000)
 Oder ein anderes Lager aus der Liste. Es ist auch möglich an anderes Lager per Hand einzufügen, solange die Syntax beachtet wird. #### / ####
@@ -37,3 +37,4 @@ Liefert ihr nun zum Beispiel Positionen aus, beachtet bitte, dass sich in diesem
 
 
 [Home](https://github.com/adakordev/SCM-Tool/wiki)
+***
