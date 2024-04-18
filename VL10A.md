@@ -1,10 +1,10 @@
 Mit dem Button VL10A hast du die Möglichkeit Aufträge direkt aus dem Tool zu beliefern, ohne ins SAP zu müssen.
 
-grafik
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/5afea92c-df42-44c5-89de-787b4fae1d43)
 
 Du selektierst einfach die entsprechenden Zellen in der Spalte „A“ auf Tabellenblatt AuftragsListe und drückst VL10A
 
-grafik
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/0bb8d90e-dc56-40ed-9929-200d55de0afa)
 
 Wichtig ist zu beachten, dass die selektierten Positionen alle das gleiche Lieferdatum haben müssen, damit alle selektierten Aufträge mitgenommen werden.
 
@@ -12,7 +12,7 @@ Es können entweder nur 1 Auftrag selektiert und per Button VL10A werden, oder v
 
 Ein weiteres Beispiel zum Verständnis:
 
-grafik
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/5264544c-0469-491f-846c-9b5cae3265b1)
 
 Soweit ich mich erinnere, funktioniert das SAP interne VL10A Auftragsbasiert, nicht Positionsbasiert.
 
@@ -20,7 +20,7 @@ Wenn ihr also den Auftrag in Zelle A2 markiert habt und VL10A drückt, dann beac
 
 Möchtet ihr wie unter Punkt 1 beschrieben mehrere Aufträge zusammen versenden, aber das Lieferdatum ist noch unterschiedlich, kann das Datum per SCM Tool für entsprechende Positionen angeglichen werden. Siehe das Drop Down Menü bei Multi.
 
-grafik
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/993b486d-e848-40a5-9211-07c32fa8d1a9)
 
 Unterschied Lieferdatum Single / Lieferdatum All:
 
@@ -32,7 +32,7 @@ Selektiere danach die entsprechenden Zellen in der Spalte „A“, bei welchen d
 
 Wähle im DropDown Lieferdatum Single aus und drücke den Button „Multi“. Das Datum wird Positionsbasiert geändert, also nur die Positionen im Auftrag, welche du in der Excel markiert hast. Nicht alle Positionen im Auftrag.
 
-grafik
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/63d53556-069b-45ec-b9b9-96c2f35e03c3)
 
 Liederdatum All:
 
@@ -44,4 +44,4 @@ Auf diesem Weg gelangt ihr sofort in den SAP Auftrag. (oder Delivery, solltet ih
 
 Selektiert ihr ein Material in Spalte „G“ und drückt MD04, MMBE, oder MM03, öffnet sich diese Transaktion für den jeweiligen Artikel, usw.
 
-grafik
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/9477a97f-d703-4545-8e54-7165d75515a5)
