@@ -12,15 +12,19 @@ Sollen mehrere Aufträge zusammen versendet werden, aber das Lieferdatum ist noc
 
 In Spalte „J“ wird das LieferDatum in der Excel Datei einfach in das gewünschte Datum verändert, hier als Beispiel 01.05.2024. (Zelle J63 +J64)
 
-Selektiere danach die entsprechenden Zellen in der Spalte „A“, bei welchen das Lieferdatum angepasst werden soll.
+Selektiere die entsprechenden Zellen in der Spalte „A“, bei welchen das Lieferdatum angepasst werden soll.
 
-Wähle im DropDown Lieferdatum Single aus und drücke den Button „Multi“. Das Datum wird Positionsbasiert geändert, also nur die Positionen im Auftrag, welche du in der Excel markiert hast. Nicht alle Positionen im Auftrag.
+Wähle im DropDown Lieferdatum Single aus und drücke den Button „Multi“. Das Datum wird Positionsbasiert geändert, also nur die Positionen im Auftrag, welche du in der Excel selektiert hast. Nicht alle Positionen im Auftrag.
 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/23e55e9a-5ce6-4ea6-9a36-8a2c55e88db3)
 
+Hält man Taste "STRG" gedrückt ist es möglich mehrere Zellen zu selektieren, auch welche nicht direkt untereinander aufgeführt sind. Beispiel "A62" und "A65"
+
+<br><br>
+
 + Liederdatum All:
 
-In diesem Fall müssen keine Aufträge/ Zellen markiert werden, es werden ALLE Positionen der aktuellen Excel Liste im SAP auf das Datum geändert, welches zur jeweiligen Position in Excel Spalte „J“ zu finden ist. (Wenn ich Lieferdatum All genutzt habe, dann meistens, wenn ich zuvor per Tool gefiltert habe. Siehe Button Filter.)
+In diesem Fall müssen keine Aufträge/ Zellen markiert werden. Es werden ALLE Positionen der aktuellen Excel Liste im SAP auf das Datum geändert, welches zur jeweiligen Position in Excel Spalte „J“ zu finden ist. (Wenn ich Lieferdatum All genutzt habe, dann meistens, wenn ich zuvor per Tool gefiltert habe. Siehe Button Filter.)
 
 <br><br>
 Übrigens, nach LieferDatum Single könnte ihr einen Auftrag in Spalte „A“ markieren und dann auf Order drücken.
