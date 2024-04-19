@@ -1,4 +1,4 @@
-Das **SCM Tool** basiert auf VBA Code und automatisiert Arbeitsabläufe zwischen SAP und Excel. <br>
+Das **SCM Tool** basiert auf VBA Code und automatisiert Arbeitsabläufe zwischen SAP Transaktionen und Excel. <br>
 Es bietet viele Funktionen, welche die täglichen Arbeitsabläufe erleichtern.
 
 Nachfolgend werden einige davon vorgestellt, welche die meisten SCM Kollegen nützlich finden könnten. <br>
