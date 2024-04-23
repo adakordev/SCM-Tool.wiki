@@ -31,7 +31,7 @@ Diesen Wert 192 Stück liefert das Makro bereits in Spalte „M“ für jeden Ar
 
 Sollte der Bestand für einen Artikel in Spalte „L“ geringer sein als der Bedarf in Spalte „M“ bedeutet das, dass nicht alle Positionen der Liste ausgeliefert werden können. Wenn der Bedarf höher ist, als die vorhandene Menge, wird die Zelle mit der bedarfsmenge in Spalte „M“ rot markiert.
 
-![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/130603bd-afa4-4ff4-932a-1863a5dd776d)
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/d83fa0ac-def3-41b5-831e-0406dc5bdc70)
 
 
 Liefert ihr nun zum Beispiel Positionen aus, beachtet bitte, dass sich in diesem Fall natürlich die auf Lager verfügbaren Mengen und die Bedarfsmengen geändert haben. <br>
