@@ -15,4 +15,4 @@ Diese Liste ist ein kleiner Auszug der tatsächlich verfügbaren Makros im SCM T
 + [StockCheck ‐ Bestandsprüfung der Open Orders Liste](https://github.com/adakordev/SCM-Tool/wiki/StockCheck-%E2%80%90-Bestandspr%C3%BCfung)<br/>
 + [Lieferdatum der Auftragspositionen ändern](https://github.com/adakordev/SCM-Tool/wiki/Lieferdatum-bei-Auftragspositionen-%C3%A4ndern)
 + [VL10A ‐ Aufträge beliefern](https://github.com/adakordev/SCM-Tool/wiki/VL10A-%E2%80%90-Auftr%C3%A4ge-beliefern)<br/>
-
++ [Haftbarhaltung ‐ nach erfolgtem Transportschaden](https://github.com/adakordev/SCM-Tool/wiki/Haftbarhaltung-%E2%80%90-nach-erfolgtem-Transportschaden)
