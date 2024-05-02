@@ -20,10 +20,18 @@ Wird zum Beispiel der Button links von In Packing gedrückt, ändern sich die Op
 <br>
 Es muss nicht unbedingt der runde RadioButton gedrückt werden um die Auswahl im DropDown Menü zu ändern. <br><br>
 
-Ist, wie in diesem Beispiel-Bild oben, der In Packing RadioButton aktiv und wir möchten zu Open Orders switchen, reicht es einfach den Open Orders Button zu drücken, der entsprechende Orders Button RadioButtton wird selektiert. Es wird empfohlen die runden RadioButtons nur als Anzeige des aktuellen Status zu nutzen, und mit den größeren Buttons wie "Open Orders", oder "In Packing", etc. zu arbeiten, was schneller und bequemer ist. <br>
+Ist, wie in diesem Beispiel-Bild oben, der In Packing RadioButton aktiv und wir möchten zu Open Orders switchen, reicht es einfach den Open Orders Button zu drücken, woraufhin der entsprechende Open Orders Button RadioButtton selektiert wird. <br>
+Es wird empfohlen die runden RadioButtons nur als Anzeige des aktuellen Status zu nutzen, und mit den größeren Buttons wie "Open Orders", oder "In Packing", etc. zu arbeiten, was schneller und bequemer ist. <br>
 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/4c901209-c4b6-46da-b6c6-8ea92ab86cdd)
+<br>
+
+**Das tatsächliche Makro um die Daten aus SAP zu holen wird ausgelöst, indem auf den Button geklickt wird, bei welchem der runde Radiobutton bereits selektiert ist.**
 
 <br>
-Das tatsächliche Makro um die Daten aus SAP zu holen wird ausgelöst, indem auf den Button geklickt wird, bei welchem der runde Radiobutton gedrückt ist.
+
+[Home](https://github.com/adakordev/SCM-Tool/wiki)
+
 <br>
+
+
