@@ -22,4 +22,4 @@ Möchtet ihr wie oben beschrieben mehrere Aufträge zusammen versenden, aber das
 
 [Lieferdatum bei Auftragspositionen ändern](https://github.com/adakordev/SCM-Tool/wiki/Lieferdatum-bei-Auftragspositionen-%C3%A4ndern)
 
-[Home](https://github.com/adakordev/SCM-Tool/wiki)
+[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
