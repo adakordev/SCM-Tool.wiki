@@ -30,7 +30,7 @@ Es wird empfohlen die runden RadioButtons nur als Anzeige des aktuellen Status z
 
 <br>
 
-[Home](https://github.com/adakordev/SCM-Tool/wiki)
+[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
 
 <br>
 
