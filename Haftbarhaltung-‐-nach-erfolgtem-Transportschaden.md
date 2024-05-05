@@ -1,18 +1,18 @@
 Jede Lieferung birgt die Möglichkeit eines Transportschadens. <br>
-Tritt dieser Fall ein wird im SAP wird eine Retoure erstellt, mit welcher eine Abholung in Auftrag gegeben wird. <br>
+Tritt dieser Fall ein muss eine Retoure in SAP erstellt werden, mit welcher eine Abholung in Auftrag gegeben wird. <br>
 
-Der Schadensverursacher muss haftbar gehalten werden, indem eine Haftbarhaltung übersendet wird. Das SCM Tool kann eine Haftbarhaltung auf einem Kopfbogen als .docx Datei auf dem Desktop ausgeben, wenn die Nummer der entsprechenden Retoure in SAP wie folgt im Tool auf dem Tab "Data" angegeben wird.
+Der Schadensverursacher muss haftbar gehalten werden, indem eine Haftbarhaltung übersendet wird. Das SCM Tool kann automatisch eine Haftbarhaltung auf einem Kopfbogen als .docx Datei auf dem Desktop ausgeben, wenn die Nummer der entsprechenden SAP Retoure wie folgt im Tool auf dem Tab "Data" angegeben wird.
 
 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/2e20759d-1d13-4f88-96d6-c509271f0c75)
 
-Im DropDown wird mit der Marke ausgewählt, auf welchem Kopfbogen die Haftbarhaltung erstellt werden soll. <br>
+Im DropDown wird mit der Marke/ Brand ausgewählt, auf welchem Kopfbogen die Haftbarhaltung erstellt werden soll. <br>
 Mit einem Klick auf "Haftbarhaltung" wird das Makro gestartet. Im nächsten Fenster muss der Dienstleister ausgewählt werden, der für den Transportschaden haftbar gehalten werden soll.
 
 <br>
 
 > [!IMPORTANT]  
-> Per VA01 im Feld Bestellnummer der Retoure sollte die Rechnungs-Nr. und die Lieferschein-Nr. angeben werden, denn aus diesem Feld werden die Nummern in der Haftbarhaltung hinterlegt. Dabei spielt es keine Rolle in welcher Reihenfolge/ Syntax die Nummern angegeben werden. Eine 7-stellige Nummer wird als Rechnungs-Nr. erkannt und eine 8-Stellige-Nr., welche mit einer 1 beginnt, wird als Lieferschein-Nr. erkannt. Dementsprechend kann in dieses Feld z.B. zusätzlich auch eine Bestellnummer des ursprünglichen Auftrags eingetragen werden.
+> Bei Erstellung der SAP Retoure per VA01 sollte im Feld Bestellnummer der Retoure die Rechnungs-Nr. und die Lieferschein-Nr. angeben werden, denn aus diesem Feld werden die Nummern in der Haftbarhaltung hinterlegt. Dabei spielt es keine Rolle in welcher Reihenfolge/ Syntax die Nummern angegeben werden. Eine 7-stellige Nummer wird als Rechnungs-Nr. erkannt und eine 8-Stellige-Nr., welche mit einer 1 beginnt, wird als Lieferschein-Nr. erkannt. Dementsprechend kann in dieses Feld z.B. zusätzlich auch eine Bestellnummer des ursprünglichen Auftrags eingetragen werden.
 
 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/09febd25-83ae-4078-be5c-df309ecb4a36)
