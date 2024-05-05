@@ -5,9 +5,9 @@ Nachdem eine Open Orders Liste gezogen wurde, möchten wir in Erfahrung bringen,
 In diesem Beispiel wurde eine **O**pen **O**rders Liste für VESTEL White gezogen.
 <br>
 
-Wird auf den **${\color{yellow}DropDown}$** Button gedrückt, sehen wir alle Läger, welche sich in der gezogenen OO *(Open Orders)* Liste befinden. Wir wählen mit einem Klick in diesem Beispiel 1400 / 1000 aus. (1400 = Lager / 1000 = Werk)
+Wird auf den **${\color{yellow}DropDown}$** Button gedrückt, werden alle Läger aufgelistet, welche sich in der gezogenen OO *(Open Orders)* Liste befinden. Wir wählen mit einem Klick in diesem Beispiel 1400 / 1000 aus. (1400 = Lager / 1000 = Werk)
 Oder ein anderes Lager aus der Liste. <br><br>
-Es ist auch möglich an anderes Lager per Hand einzufügen, solange folgende Syntax beachtet wird.: #### / ####
+Es ist auch möglich ein anderes Lager per Hand für die Suche einzufügen, solange folgende Syntax beachtet wird.: #### / ####
 
  
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/9a775bd0-575b-41c7-a3e2-6a97b5c2f0c0)
@@ -40,5 +40,5 @@ Liefert ihr nun zum Beispiel Positionen aus, beachtet bitte, dass sich in diesem
 Das wird dann sichtbar, wenn ihr nochmals einen StockCheck laufen lässt.
 
 
-[Home](https://github.com/adakordev/SCM-Tool/wiki)
+[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
 ***
