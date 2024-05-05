@@ -1,8 +1,25 @@
 Jede Lieferung birgt die Möglichkeit eines Transportschadens. <br>
-Üblicherweise wird im SAP eine Retoure erstellt, mit welcher eine Abholung in Auftrag gegeben werden kann. <br>
+Tritt dieser Fall ein wird im SAP wird eine Retoure erstellt, mit welcher eine Abholung in Auftrag gegeben wird. <br>
 
-Der Schadensverursacher muss haftbar gehalten werden, indem eine Haftbarhaltung übersendet wird. Das SCM Tool kann eine Haftbarhaltung auf einen Kopfbogen als .docx Datei ausgeben, wenn zuvor eine entsprechend Retoure in SAP angelegt worden ist.
+Der Schadensverursacher muss haftbar gehalten werden, indem eine Haftbarhaltung übersendet wird. Das SCM Tool kann eine Haftbarhaltung auf einem Kopfbogen als .docx Datei auf dem Desktop ausgeben, wenn die Nummer der entsprechenden Retoure in SAP wie folgt im Tool auf dem Tab "Data" angegeben wird.
 
-80286299
 
-[Home](https://github.com/adakordev/SCM-Tool/wiki)
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/2e20759d-1d13-4f88-96d6-c509271f0c75)
+
+Im DropDown wird mit der Marke ausgewählt, auf welchem Kopfbogen die Haftbarhaltung erstellt werden soll.
+
+<br>
+
+> [!IMPORTANT]  
+> Per VA01 im Feld Bestellnummer der Retoure sollte die Rechnungs-Nr. und die Lieferschein-Nr. angeben werden, denn aus diesem Feld werden die Nummern in der Haftbarhaltung hinterlegt. Dabei spielt es keine Rolle in welcher Reihenfolge/ Syntax die Nummern angegeben werden. Eine 7-stellige Nummer wird als Rechnungs-Nr. erkannt und eine 8-Stellige-Nr., welche mit einer 1 beginnt, wird als Lieferschein-Nr. erkannt. Dementsprechend kann in dieses Feld z.B. zusätzlich auch eine Bestellnummer des ursprünglichen Auftrags eingetragen werden.
+
+
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/09febd25-83ae-4078-be5c-df309ecb4a36)
+<br><br>
+
+> [!IMPORTANT]  
+> Auch die Art der Beschädigung kann automatisch aus dem SAP Retouren-Beleg ausgelesen werden. Die Informationen, welche als Formularkopftext hinterlegt sind, werden automatisch in die Haftbarhaltung übernommen.
+
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/2e109d99-0cfd-4f20-9b33-ae77013e4ca6)
+
+[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
