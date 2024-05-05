@@ -36,4 +36,4 @@ Selektiert ihr ein Material in Spalte „G“ und drückt MD04, MMBE, oder MM03,
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/f448876b-2054-47b2-a06f-9705cb71ae98)
 
 
-[Home](https://github.com/adakordev/SCM-Tool/wiki)
+[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
