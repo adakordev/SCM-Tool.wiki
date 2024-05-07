@@ -4,11 +4,13 @@ Zu Beginn werden Auftragsdaten und -Mengen benötigt, anhand welcher ein Überbl
 Diese Auftragsdaten holen wir uns bequem über das SCM Tool. <br>
 Zunächst wechseln wir per Klick zum Tab "Data". <br>
 
-![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/03c22abb-0ce1-4e80-8656-c032498f7a40)
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/41e2a585-b6c5-4aa2-ac27-36ae301fd763)
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/75cbe902-7e72-49e7-8e90-65808542fadf)
+
 
 In diesem Tab werden hauptsächlich Daten aus SAP in die Tool-Excel kopiert um mit diesen arbeiten zu können. <br>
 
-Um eine Datenabfrage zu starten, muss der kleine runde RadioButton links vom jeweiligen Button markiert sein. Ist das der Fall startet ein Klick auf den eckigen Button die SAP Abfrage. Siehe linkes Bild unten, Radiobutton links ist markiert und Open Orders kann mit einem Klick gestartet werden.
+Um eine Datenabfrage zu starten, muss der kleine runde RadioButton links vom jeweiligen Button markiert sein. Siehe Bild unten. Ist das der Fall startet ein Klick auf den eckigen Button die SAP Abfrage. Siehe linkes Bild unten, Radiobutton links ist markiert und Open Orders kann mit einem Klick gestartet werden.
 
 Als Beispiel möchten wir die In Packing Liste "SHARP DE Alle" ziehen. In der Ausgangsposition ist der RadioButton, links neben dem Button "Open Orders" selektiert. <br><br>
 Um die In Packing Suche zu starten, muss aber der RadioButton jeweils neben dem Button markiert sein, zu welchem die Suche gestartet werden soll. <br>
