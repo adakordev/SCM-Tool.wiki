@@ -10,7 +10,7 @@ In diesem Tab werden hauptsächlich Daten aus SAP in die Tool-Excel kopiert um m
 
 Um eine Datenabfrage zu starten, muss der kleine runde RadioButton links vom jeweiligen Button markiert sein. Ist das der Fall startet ein Klick auf den eckigen Button die SAP Abfrage. Siehe linkes Bild unten, Radiobutton links ist markiert und Open Orders kann mit einem Klick gestartet werden.
 
-Als Beispiel möchten wir die In Packing Liste "SHARP DE Alle" ziehen. In der Ausgangsposition ist der RadioButton, links neben dem Button "Open Orders" markiert. <br><br>
+Als Beispiel möchten wir die In Packing Liste "SHARP DE Alle" ziehen. In der Ausgangsposition ist der RadioButton, links neben dem Button "Open Orders" selektiert. <br><br>
 Um die In Packing Suche zu starten, muss aber der RadioButton jeweils neben dem Button markiert sein, zu welchem die Suche gestartet werden soll. <br>
 
 Mit einem Klick auf In Packing, wurde der RadioButton links von In Packing selektiert. Wird Button In Packing ein weiteres mal gedrückt, startet die SAP Abfrage zu In Packing.
