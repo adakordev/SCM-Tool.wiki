@@ -24,7 +24,8 @@ Mit einem Klick auf In Packing, wurde der RadioButton links von In Packing selek
 > Merke.: Erster Klick ändert den selektierten RadioButton, zweiter Klick startet das Makro.
 
 Der Sinn dieser RadioButtons links ist, dass sie den Inhalt des DropDown Menüs ändern. <br>
-Im DropDown kann genauer ausgewählt werden, für welche Marke und Zeitraum die Abfrage durchgeführt werden soll. Es gibt unterschiedliche Parameter für Open Orders, In Packing, Fakturadaten, StockList usw.
+Im DropDown kann genauer ausgewählt werden, für welche Marke und Zeitraum die Abfrage durchgeführt werden soll. <br>
+Es gibt unterschiedliche Parameter für Open Orders, In Packing, Fakturadaten, StockList usw.
 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/4070e610-fa3f-4ec6-b0e0-d6e429937f21)
 
