@@ -10,15 +10,15 @@ In diesem Tab werden hauptsächlich Daten aus SAP in die Tool-Excel kopiert um m
 
 Um eine Datenabfrage zu starten, muss der kleine runde RadioButton links vom jeweiligen Button markiert sein. Ist das der Fall startet ein Klick auf den eckigen Button die SAP Abfrage. Siehe linkes Bild unten, Radiobutton links ist markiert und Open Orders kann mit einem Klick gestartet werden.
 
-Als Beispiel möchten wir die In Packing Liste "SHARP DE Alle" ziehen. In der Ausgangsposition ist der RadioButton, links neben dem Button "Open Orders" markiert. Um die In Packing Suche zu starten, muss aber jeweils der RadioButton neben dem Button markiert sein, zu welchem die Suche gestartet werden soll. <br>
+Als Beispiel möchten wir die In Packing Liste "SHARP DE Alle" ziehen. In der Ausgangsposition ist der RadioButton, links neben dem Button "Open Orders" markiert. <br>
+Um die In Packing Suche zu starten, muss aber der RadioButton jeweils neben dem Button markiert sein, zu welchem die Suche gestartet werden soll. <br>
 Mit einem Klick auf In Packing, wurde der RadioButton links von In Packing markiert. Wird Button In Packing ein weiteres mal gedrückt, startet die SAP Abfrage zu In Packing.
-
-> [!IMPORTANT]  
-> Merke.: 1. Klick ändert den selektierten RadioButton, 2. Klick startet das Makro
 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/aed4d1e4-6c5d-42ed-abe5-f898e96de3f4) 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/d7c0de1e-3c6d-40c9-8024-ebe3e8edab68)
 
+> [!IMPORTANT]  
+> Merke.: 1. Klick ändert den selektierten RadioButton, 2. Klick startet das Makro
 
 Der Sinn dieser RadioButtons links ist, dass sie den Inhalt des DropDown Menüs ändern. Im DropDown kann genauer ausgewählt werden, für welche Marke und Zeitraum die Abfrage durchgeführt werden soll. Es gibt unterschiedliche Parameter für Open Orders, In Packing, Fakturadaten, StockList usw.
 
