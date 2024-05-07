@@ -6,27 +6,25 @@ Zunächst wechseln wir per Klick zum Tab "Data". <br>
 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/03c22abb-0ce1-4e80-8656-c032498f7a40)
 
-In diesem Tab werden hauptsächlich Daten aus SAP in die Tool-Excel kopiert um in weiteren Schritten mit diesen arbeiten zu können. <br><br>
-Damit die gewünschten Daten aus SAP gezogen werden, vorab eine kurze Erklärung zu den markierten runden RadioButtons. <br>
-Je nachdem, welcher Button aktiviert ist, siehe schwarzer Punkt im Kreis, hat Einfluss darauf, welche Optionen im DropDown Menü angezeigt werden. <br>
-In diesem Fall sind die Open Orders Optionen aktiviert.
+In diesem Tab werden hauptsächlich Daten aus SAP in die Tool-Excel kopiert um mit diesen arbeiten zu können. <br>
 
-![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/fbf731fb-bd4c-44bc-afcb-85ae5db5dc9d)
+Um eine Datenabfrage zu starten, muss der kleine runde RadioButton links vom jeweiligen Button markiert sein. Ist das der Fall startet ein Klick auf den eckigen Button die SAP Abfrage. Siehe linkes Bild unten, Radiobutton links ist markiert und Open Orders kann mit einem Klick gestartet werden.
 
-Wird zum Beispiel der Button links von In Packing gedrückt, ändern sich die Optionen im Dropdown Menü.:
+Als Beispiel möchten wir die In Packing Liste "SHARP DE Alle" ziehen. In der Ausgangsposition ist der RadioButton, links neben dem Button "Open Orders" markiert. Um die In Packing Suche zu starten, muss aber jeweils der RadioButton neben dem Button markiert sein, zu welchem die Suche gestartet werden soll. <br>
+Mit einem Klick auf In Packing, wurde der RadioButton links von In Packing markiert. Wird Button In Packing ein weiteres mal gedrückt, startet die SAP Abfrage zu In Packing.
+
+> [!IMPORTANT]  
+> Merke.: 1. Klick ändert den selektierten RadioButton, 2. Klick startet das Makro
+
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/aed4d1e4-6c5d-42ed-abe5-f898e96de3f4) 
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/d7c0de1e-3c6d-40c9-8024-ebe3e8edab68)
+
+
+Der Sinn dieser RadioButtons links ist, dass sie den Inhalt des DropDown Menüs ändern. Im DropDown kann genauer ausgewählt werden, für welche Marke und Zeitraum die Abfrage durchgeführt werden soll. Es gibt unterschiedliche Parameter für Open Orders, In Packing, Fakturadaten, StockList usw.
 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/4070e610-fa3f-4ec6-b0e0-d6e429937f21)
 
-<br>
-Es muss nicht unbedingt der runde RadioButton gedrückt werden um die Auswahl im DropDown Menü zu ändern. <br><br>
-
-Ist, wie in diesem Beispiel-Bild oben, der In Packing RadioButton aktiv und wir möchten zu Open Orders switchen, reicht es einfach den Open Orders Button zu drücken, woraufhin der entsprechende Open Orders Button RadioButtton selektiert wird. <br>
-Es wird empfohlen die runden RadioButtons nur als Anzeige des aktuellen Status zu nutzen, und mit den größeren Buttons wie "Open Orders", oder "In Packing", etc. zu arbeiten, was schneller und bequemer ist. <br>
-
-![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/4c901209-c4b6-46da-b6c6-8ea92ab86cdd)
-<br>
-
-**Das tatsächliche Makro um die Daten aus SAP zu holen wird ausgelöst, indem auf den Button geklickt wird, bei welchem der runde Radiobutton bereits selektiert ist.**
+Das tatsächliche Makro um die Daten aus SAP zu holen wird ausgelöst, indem auf den Button geklickt wird, bei welchem der runde Radiobutton bereits selektiert ist.
 
 <br>
 
