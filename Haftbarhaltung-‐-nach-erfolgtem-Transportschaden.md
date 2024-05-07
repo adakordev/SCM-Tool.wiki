@@ -1,7 +1,7 @@
 Jede Lieferung birgt die Möglichkeit eines Transportschadens. <br>
 Tritt dieser Fall ein muss eine Retoure in SAP erstellt werden, mit welcher eine Abholung in Auftrag gegeben wird. <br>
 
-Der Schadensverursacher muss haftbar gehalten werden, indem eine Haftbarhaltung übersendet wird. Das SCM Tool kann automatisch eine Haftbarhaltung auf einem Kopfbogen als .docx Datei auf dem Desktop ausgeben, wenn die Nummer der entsprechenden SAP Retoure wie folgt im Tool auf dem Tab "Data" angegeben wird.
+Der Schadensverursacher muss haftbar gehalten werden, indem eine Haftbarhaltung übersendet wird. Das SCM Tool kann eine Haftbarhaltung automatisch auf einem Kopfbogen als .docx Datei auf dem Desktop ausgeben, wenn die Nummer der entsprechenden SAP Retoure wie folgt im Tool auf dem Tab "Data" angegeben wird.
 
 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/2e20759d-1d13-4f88-96d6-c509271f0c75)
