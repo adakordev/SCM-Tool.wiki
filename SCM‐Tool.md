@@ -49,7 +49,7 @@ Danach und im gleichen Fenster 1. Übernehmen und 2. OK
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/0404660f-7358-4725-8d36-f9729511004a)
 
 
-[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#men%C3%BC---toolnutzung)
+[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#main-manu)
 
 ***
 <br>
@@ -59,7 +59,7 @@ Danach und im gleichen Fenster 1. Übernehmen und 2. OK
 Damit die Makros richtig funktionieren müssen in einigen relevanten SAP Transaktionen die Layouts angepasst werden. <br><br>
 Die neuen Kollegen befragen Bitte einen Kollegen dazu und bitten kurz um Hilfe.
 
-[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
+[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#main-manu)
 
 ***
 <br>
@@ -100,8 +100,7 @@ Es gibt unterschiedliche Parameter für Open Orders, In Packing, Fakturadaten, S
 Das tatsächliche Makro um die Daten aus SAP zu holen wird ausgelöst, indem auf den Button geklickt wird, bei welchem der runde Radiobutton bereits selektiert ist.
 
 <br>
-
-[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
+[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#main-manu)
 
 ***
 <br>
@@ -149,7 +148,7 @@ Liefert ihr nun zum Beispiel Positionen aus, beachtet bitte, dass sich in diesem
 Das wird dann sichtbar, wenn ihr nochmals einen StockCheck laufen lässt.
 
 
-[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
+[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#main-manu)
 
 ***
 <br>
@@ -194,7 +193,7 @@ Selektiert ihr ein Material in Spalte „G“ und drückt MD04, MMBE, oder MM03,
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/f448876b-2054-47b2-a06f-9705cb71ae98)
 
 
-[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
+[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#main-manu)
 
 ***
 <br>
@@ -225,7 +224,7 @@ Möchtet ihr wie oben beschrieben mehrere Aufträge zusammen versenden, aber das
 
 [Lieferdatum bei Auftragspositionen ändern](https://github.com/adakordev/SCM-Tool/wiki/Lieferdatum-bei-Auftragspositionen-%C3%A4ndern)
 
-[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
+[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#main-manu)
 
 ***
 <br>
@@ -267,4 +266,4 @@ Die Rechnungs-Nr. wird im zu erstellendem Beleg als Haftbarhaltung Nr. verwendet
 Die neu erstellte Datei auf dem Desktop wird automatisch geöffnet um ggf. Ergänzungen durchführen zu können.
 
 
-[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
+[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#main-manu)
