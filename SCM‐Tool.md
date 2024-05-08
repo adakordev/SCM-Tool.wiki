@@ -49,7 +49,7 @@ Danach und im gleichen Fenster 1. Übernehmen und 2. OK
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/0404660f-7358-4725-8d36-f9729511004a)
 
 
-[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
+[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#men%C3%BC---toolnutzung)
 
 ***
 <br>
