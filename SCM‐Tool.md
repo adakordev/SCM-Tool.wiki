@@ -11,11 +11,58 @@ Diese Liste ist ein kleiner Auszug der tatsächlich verfügbaren Makros im SCM T
 
 ### Menü - Toolnutzung 
 
-+ [Open Orders ‐ Liste mit Aufträgen aus SAP ziehen](https://github.com/adakordev/SCM-Tool/wiki/Open-Orders-%E2%80%90-Liste-mit-Auftr%C3%A4gen-aus-SAP-ziehen)
-+ [StockCheck ‐ Bestandsprüfung der Open Orders Liste](https://github.com/adakordev/SCM-Tool/wiki/StockCheck-%E2%80%90-Bestandspr%C3%BCfung)<br/>
-+ [Lieferdatum der Auftragspositionen ändern](https://github.com/adakordev/SCM-Tool/wiki/Lieferdatum-bei-Auftragspositionen-%C3%A4ndern)
-+ [VL10A ‐ Aufträge beliefern](https://github.com/adakordev/SCM-Tool/wiki/VL10A-%E2%80%90-Auftr%C3%A4ge-beliefern)<br/>
-+ [Haftbarhaltung ‐ nach erfolgtem Transportschaden](https://github.com/adakordev/SCM-Tool/wiki/Haftbarhaltung-%E2%80%90-nach-erfolgtem-Transportschaden)
++ [Open Orders ‐ Liste mit Aufträgen aus SAP ziehen](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#open-orders)
++ [StockCheck ‐ Bestandsprüfung der Open Orders Liste](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#stockcheck)<br/>
++ [Lieferdatum der Auftragspositionen ändern](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#lieferdatum)
++ [VL10A ‐ Aufträge beliefern](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#vl10a)<br/>
++ [Haftbarhaltung ‐ nach erfolgtem Transportschaden](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#haftbarhaltung)
+
+***
+<br>
+
+### Skriptunterstützung
+
+Bei neuen Nutzern muss eine SAP Meldung ausgeschaltet werden, welche jedes Mal unnötigerweise aufploppt, wenn ein Makro gestartet wird.
+
+
+Zunächst den Button ganz rechts mit den Zahnrädern/ Einstellungen drücken. Auch wenn es bei euch ggf. anders aussieht, z.B. ein Button der rot, grün, blau ist, es ist der Button ganz rechts in der Leiste.
+
+Den ersten Eintrag Optionen wählen.
+
+ 
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/fa7fe1b8-9da0-462f-929c-b924336be0cb)
+
+
+Neues Fenster öffnet sich:
+
+Barrierefreiheit & Skripting
+Skriptunterstützung
+Die Häkchen setzen, wie im nachfolgenden Bild zu sehen.
+
+ 
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/af819466-46b0-4645-ae1d-3ba3c17cebbe)
+
+
+Danach und im gleichen Fenster 1. Übernehmen und 2. OK
+
+ 
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/0404660f-7358-4725-8d36-f9729511004a)
+
+
+[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
+
+***
+<br>
+
+### Layouts
+
+Damit die Makros richtig funktionieren müssen in einigen relevanten SAP Transaktionen die Layouts angepasst werden. <br><br>
+Die neuen Kollegen befragen Bitte einen Kollegen dazu und bitten kurz um Hilfe.
+
+[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
+
+***
+<br>
 
 ### Open Orders
 
@@ -56,10 +103,10 @@ Das tatsächliche Makro um die Daten aus SAP zu holen wird ausgelöst, indem auf
 
 [SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
 
+***
 <br>
 
 ### StockCheck
-
 
 Nachdem eine Open Orders Liste gezogen wurde, möchten wir in Erfahrung bringen, welche Artikel dieser AuftragsListe auf Lager und somit lieferbar sind sowie welche nicht. Mit Hilfe des Tools können wir alle Artikel der Liste sehr schnell auf Verfügbarkeit in einem bestimmten Lager prüfen.
 <br><br>
@@ -80,7 +127,6 @@ Der StockCheck wird mit einem Klick auf den Button **Stock** gestartet.
 
  
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/cf448e17-f630-45a6-9fcb-6813c05320a6)
-
 
 
 Nach ein paar Sekunden stellen wir fest, dass sich die Spalten „L“ und „M“ verändert haben. <br><br>
@@ -104,7 +150,9 @@ Das wird dann sichtbar, wenn ihr nochmals einen StockCheck laufen lässt.
 
 
 [SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
+
 ***
+<br>
 
 ### Lieferdatum
 
@@ -112,7 +160,7 @@ Das wird dann sichtbar, wenn ihr nochmals einen StockCheck laufen lässt.
 Sollen mehrere Aufträge zusammen versendet werden, aber das Lieferdatum ist noch unterschiedlich, kann das Datum per SCM Tool für entsprechende Positionen angeglichen werden. Siehe das Drop Down Menü bei Multi.
 
 
-![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/8de5506a-b650-4636-a3fd-ff8dc33477d3)
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/f50390af-c123-4329-a63f-d292bac4180b)
 
 <br>
 
@@ -148,6 +196,9 @@ Selektiert ihr ein Material in Spalte „G“ und drückt MD04, MMBE, oder MM03,
 
 [SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
 
+***
+<br>
+
 ### VL10A
 
 Mit dem Button VL10A besteht die Möglichkeit Aufträge direkt aus dem Tool zu beliefern, ohne ins SAP zu müssen.
@@ -176,6 +227,8 @@ Möchtet ihr wie oben beschrieben mehrere Aufträge zusammen versenden, aber das
 
 [SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
 
+***
+<br>
 
 ### Haftbarhaltung
 
