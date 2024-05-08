@@ -170,7 +170,7 @@ In Spalte „J“ wird das LieferDatum in der Excel Datei einfach in das gewüns
 
 Selektiere die entsprechenden Zellen in der Spalte „A“, bei welchen das Lieferdatum angepasst werden soll.
 
-Wähle im DropDown Lieferdatum Single aus und drücke den Button „Multi“. Das Datum wird Positionsbasiert geändert, also nur die Positionen im Auftrag, welche du in der Excel selektiert hast. Nicht alle Positionen im Auftrag.
+Wähle im DropDown Lieferdatum Single aus und drücke den Button „Multi“. Das Datum wird Positionsbasiert geändert, also nur die Positionen im SAP Auftrag, welche du in der Excel selektiert hast. Nicht alle Positionen im SAP Auftrag.
 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/23e55e9a-5ce6-4ea6-9a36-8a2c55e88db3)
 
