@@ -7,7 +7,7 @@ Diese Liste ist ein kleiner Auszug der tatsächlich verfügbaren Makros im SCM T
 ### Einrichtung
 
 + [Skriptunterstützung](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#skriptunterst%C3%BCtzung) <br/>
-+ [Layouts](https://github.com/adakordev/SCM-Tool/wiki/Einrichtung-%E2%80%90-Layouts)
++ [Layouts](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#layouts)
 
 ### Menü - Toolnutzung 
 
