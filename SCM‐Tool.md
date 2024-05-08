@@ -106,3 +106,112 @@ Das wird dann sichtbar, wenn ihr nochmals einen StockCheck laufen lässt.
 [SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
 ***
 
+### Lieferdatum
+
+
+Sollen mehrere Aufträge zusammen versendet werden, aber das Lieferdatum ist noch unterschiedlich, kann das Datum per SCM Tool für entsprechende Positionen angeglichen werden. Siehe das Drop Down Menü bei Multi.
+
+
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/8de5506a-b650-4636-a3fd-ff8dc33477d3)
+
+<br>
+
+**Unterschied Lieferdatum Single / Lieferdatum All:**
+
++ Lieferdatum Single:
+
+In Spalte „J“ wird das LieferDatum in der Excel Datei einfach in das gewünschte Datum verändert, hier als Beispiel 01.05.2024. (Zelle J63 +J64)
+
+Selektiere die entsprechenden Zellen in der Spalte „A“, bei welchen das Lieferdatum angepasst werden soll.
+
+Wähle im DropDown Lieferdatum Single aus und drücke den Button „Multi“. Das Datum wird Positionsbasiert geändert, also nur die Positionen im Auftrag, welche du in der Excel selektiert hast. Nicht alle Positionen im Auftrag.
+
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/23e55e9a-5ce6-4ea6-9a36-8a2c55e88db3)
+
+Hält man Taste "STRG" gedrückt ist es möglich mehrere Zellen zu selektieren, auch welche nicht direkt untereinander aufgeführt sind. Beispiel "A62" und "A65"
+
+<br><br>
+
++ Liederdatum All:
+
+In diesem Fall müssen keine Aufträge/ Zellen markiert werden. Es werden ALLE Positionen der aktuellen Excel Liste im SAP auf das Datum geändert, welches zur jeweiligen Position in Excel Spalte „J“ zu finden ist. (Wenn ich Lieferdatum All genutzt habe, dann meistens, wenn ich zuvor per Tool gefiltert habe. Siehe Button Filter.)
+
+<br><br>
+Übrigens, nach LieferDatum Single könnte ihr einen Auftrag in Spalte „A“ markieren und dann auf Order drücken.
+
+Auf diesem Weg gelangt ihr sofort in den SAP Auftrag. (oder Delivery, solltet ihr eine Lieferscheinliste/ In Packing offen haben.)
+
+Selektiert ihr ein Material in Spalte „G“ und drückt MD04, MMBE, oder MM03, öffnet sich diese Transaktion für den jeweiligen Artikel, usw.
+
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/f448876b-2054-47b2-a06f-9705cb71ae98)
+
+
+[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
+
+### VL10A
+
+Mit dem Button VL10A besteht die Möglichkeit Aufträge direkt aus dem Tool zu beliefern, ohne ins SAP zu müssen.
+
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/5afea92c-df42-44c5-89de-787b4fae1d43)
+
+Es werden einfach einfach die entsprechenden Zellen mit Auftragsnummern in der Spalte „A“ auf Tabellenblatt AuftragsListe selektiert und im Anschluss VL10A gedrückt.
+
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/0bb8d90e-dc56-40ed-9929-200d55de0afa)
+
+Wichtig ist zu beachten, dass die selektierten Positionen alle das gleiche Lieferdatum aufweisen müssen, damit alle selektierten Aufträge mitgenommen werden.
+
+Es können entweder nur 1 Auftrag selektiert und per Button VL10A werden, oder viele. Es wurden auch schon weit über 50 Aufträge selektiert und per VL10A Makro versendet, etc.
+
+Ein weiteres Beispiel zum Verständnis:
+
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/5264544c-0469-491f-846c-9b5cae3265b1)
+
+Das SAP interne VL10A funktioniert Auftragsbasiert, nicht Positionsbasiert.
+
+Wenn der Auftrag in Zelle A2 markiert und VL10A gedrückt wurde, sollte beachtet werden, dass alle Positionen des Auftrags beliefert werden. Die nicht selektierte Position in Zeile 3 wird auch beliefert, auch wenn nur Zeile 2 selektiert ist, da es sich um den gleichen Auftrag handelt. *(-> Auftragsbasiert, nicht Positionsbasiert)* <br><br>
+
+Möchtet ihr wie oben beschrieben mehrere Aufträge zusammen versenden, aber das Lieferdatum ist noch unterschiedlich, kann das Datum per SCM Tool für entsprechende Positionen angeglichen werden. 
+
+[Lieferdatum bei Auftragspositionen ändern](https://github.com/adakordev/SCM-Tool/wiki/Lieferdatum-bei-Auftragspositionen-%C3%A4ndern)
+
+[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
+
+
+### Haftbarhaltung
+
+Jede Lieferung birgt die Möglichkeit eines Transportschadens. <br>
+Tritt dieser Fall ein muss eine Retoure in SAP erstellt werden, mit welcher eine Abholung in Auftrag gegeben wird. <br>
+
+Der Schadensverursacher muss haftbar gehalten werden, indem eine Haftbarhaltung übersendet wird. Das SCM Tool kann eine Haftbarhaltung automatisch auf einem Kopfbogen als .docx Datei auf dem Desktop ausgeben, wenn die Nummer der entsprechenden SAP Retoure wie folgt im Tool auf dem Tab "Data" angegeben wird.
+
+
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/2e20759d-1d13-4f88-96d6-c509271f0c75)
+
+Im DropDown wird mit der Marke/ Brand ausgewählt, auf welchem Kopfbogen die Haftbarhaltung erstellt werden soll. <br>
+Mit einem Klick auf "Haftbarhaltung" wird das Makro gestartet. Im nächsten Fenster muss der Dienstleister ausgewählt werden, der für den Transportschaden haftbar gehalten werden soll.
+
+<br>
+
+> [!IMPORTANT]  
+> Bei Erstellung der SAP Retoure per VA01 sollte im Feld Bestellnummer der Retoure die Rechnungs-Nr. und die Lieferschein-Nr. angeben werden, denn aus diesem Feld werden die Nummern in der Haftbarhaltung hinterlegt. Dabei spielt es keine Rolle in welcher Reihenfolge/ Syntax die Nummern angegeben werden. Eine 7-stellige Nummer wird als Rechnungs-Nr. erkannt und eine 8-Stellige-Nr., welche mit einer 1 beginnt, wird als Lieferschein-Nr. erkannt. Dementsprechend kann in dieses Feld z.B. zusätzlich auch eine Bestellnummer des ursprünglichen Auftrags eingetragen werden.
+
+
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/09febd25-83ae-4078-be5c-df309ecb4a36)
+<br>
+Die Rechnungs-Nr. wird im zu erstellendem Beleg als Haftbarhaltung Nr. verwendet.:
+<br><br>
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/6151f46f-8704-4906-86b7-febafc036d7c)
+
+<br>
+
+> [!IMPORTANT]  
+> Auch die Art der Beschädigung kann automatisch aus dem SAP Retouren-Beleg ausgelesen werden. Die Informationen, welche als Formularkopftext hinterlegt sind, werden automatisch in die Haftbarhaltung übernommen.
+
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/2e109d99-0cfd-4f20-9b33-ae77013e4ca6)
+
+<br>
+
+Die neu erstellte Datei auf dem Desktop wird automatisch geöffnet um ggf. Ergänzungen durchführen zu können.
+
+
+[SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM-Tool-%E2%80%90-Main-Menu)
