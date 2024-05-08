@@ -22,16 +22,14 @@ Diese Liste ist ein kleiner Auszug der tatsächlich verfügbaren Makros im SCM T
 
 ### Skriptunterstützung
 
-Bei neuen Nutzern muss eine SAP Meldung ausgeschaltet werden, welche jedes Mal unnötigerweise aufploppt, wenn ein Makro gestartet wird.
 
+Bei neuen Nutzern muss eine SAP Meldung ausgeschaltet werden, welche jedes Mal unnötigerweise aufploppt, wenn ein Makro gestartet wird.
 
 Zunächst den Button ganz rechts mit den Zahnrädern/ Einstellungen drücken. Auch wenn es bei euch ggf. anders aussieht, z.B. ein Button der rot, grün, blau ist, es ist der Button ganz rechts in der Leiste.
 
 Den ersten Eintrag Optionen wählen.
 
- 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/fa7fe1b8-9da0-462f-929c-b924336be0cb)
-
 
 Neues Fenster öffnet sich:
 
@@ -39,32 +37,32 @@ Barrierefreiheit & Skripting
 Skriptunterstützung
 Die Häkchen setzen, wie im nachfolgenden Bild zu sehen.
 
- 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/af819466-46b0-4645-ae1d-3ba3c17cebbe)
-
 
 Danach und im gleichen Fenster 1. Übernehmen und 2. OK
 
- 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/0404660f-7358-4725-8d36-f9729511004a)
 
-
 [SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#main-manu)
+
 
 ***
 <br>
 
 ### Layouts
 
+
 Damit die Makros richtig funktionieren müssen in einigen relevanten SAP Transaktionen die Layouts angepasst werden. <br><br>
 Die neuen Kollegen befragen Bitte einen Kollegen dazu und bitten kurz um Hilfe.
 
 [SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#main-manu)
 
+
 ***
 <br>
 
 ### Open Orders
+
 
 Welcher Kunde bestellte welche Artikel, wie viele Stück und wann sollen diese wohin geliefert werden? <br>
 Zu Beginn werden Auftragsdaten und -Mengen benötigt, anhand welcher ein Überblick der aktuellen Situation möglich ist. <br>
@@ -98,14 +96,16 @@ Es gibt unterschiedliche Parameter für Open Orders, In Packing, Fakturadaten, S
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/4070e610-fa3f-4ec6-b0e0-d6e429937f21)
 
 Das tatsächliche Makro um die Daten aus SAP zu holen wird ausgelöst, indem auf den Button geklickt wird, bei welchem der runde Radiobutton bereits selektiert ist.
-
 <br>
+
 [SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#main-manu)
+
 
 ***
 <br>
 
 ### StockCheck
+
 
 Nachdem eine Open Orders Liste gezogen wurde, möchten wir in Erfahrung bringen, welche Artikel dieser AuftragsListe auf Lager und somit lieferbar sind sowie welche nicht. Mit Hilfe des Tools können wir alle Artikel der Liste sehr schnell auf Verfügbarkeit in einem bestimmten Lager prüfen.
 <br><br>
@@ -118,15 +118,11 @@ Oder ein anderes Lager aus der Liste. <br><br>
 Es ist auch möglich ein anderes Lager per Hand für die Suche einzufügen, solange folgende Syntax beachtet wird.: <br>
 "#### / ####"
 
- 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/9a775bd0-575b-41c7-a3e2-6a97b5c2f0c0)
-
 
 Der StockCheck wird mit einem Klick auf den Button **Stock** gestartet.
 
- 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/cf448e17-f630-45a6-9fcb-6813c05320a6)
-
 
 Nach ein paar Sekunden stellen wir fest, dass sich die Spalten „L“ und „M“ verändert haben. <br><br>
 
@@ -147,8 +143,8 @@ Natürlich können Positionen trotzdem ausgeliefert werden, solange der Bestand 
 Liefert ihr nun zum Beispiel Positionen aus, beachtet bitte, dass sich in diesem Fall natürlich die auf Lager verfügbaren Mengen und die Bedarfsmengen geändert haben. <br>
 Das wird dann sichtbar, wenn ihr nochmals einen StockCheck laufen lässt.
 
-
 [SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#main-manu)
+
 
 ***
 <br>
@@ -192,13 +188,14 @@ Selektiert ihr ein Material in Spalte „G“ und drückt MD04, MMBE, oder MM03,
 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/f448876b-2054-47b2-a06f-9705cb71ae98)
 
-
 [SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#main-manu)
+
 
 ***
 <br>
 
 ### VL10A
+
 
 Mit dem Button VL10A besteht die Möglichkeit Aufträge direkt aus dem Tool zu beliefern, ohne ins SAP zu müssen.
 
@@ -226,10 +223,12 @@ Möchtet ihr wie oben beschrieben mehrere Aufträge zusammen versenden, aber das
 
 [SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#main-manu)
 
+
 ***
 <br>
 
 ### Haftbarhaltung
+
 
 Jede Lieferung birgt die Möglichkeit eines Transportschadens. <br>
 Tritt dieser Fall ein muss eine Retoure in SAP erstellt werden, mit welcher eine Abholung in Auftrag gegeben wird. <br>
