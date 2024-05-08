@@ -9,7 +9,7 @@ Diese Liste ist ein kleiner Auszug der tatsächlich verfügbaren Makros im SCM T
 + [Skriptunterstützung](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#skriptunterst%C3%BCtzung) <br/>
 + [Layouts](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#layouts)
 
-### Menü - Toolnutzung 
+### Main Manu 
 
 + [Open Orders ‐ Liste mit Aufträgen aus SAP ziehen](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#open-orders)
 + [StockCheck ‐ Bestandsprüfung der Open Orders Liste](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#stockcheck)<br/>
