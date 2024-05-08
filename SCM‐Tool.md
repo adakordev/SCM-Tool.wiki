@@ -166,7 +166,7 @@ Sollen mehrere Aufträge zusammen versendet werden, aber das Lieferdatum ist noc
 
 + Lieferdatum Single:
 
-In Spalte „J“ wird das LieferDatum in der Excel Datei einfach in das gewünschte Datum verändert, hier als Beispiel 01.05.2024. (Zelle J63 +J64)
+In Spalte „J“ wird das LieferDatum in der Excel Datei einfach in das gewünschte Datum verändert, hier als Beispiel von 29.03.2024 auf 01.05.2024. (Zelle J63 +J64)
 
 Selektiere die entsprechenden Zellen in der Spalte „A“, bei welchen das Lieferdatum angepasst werden soll.
 
