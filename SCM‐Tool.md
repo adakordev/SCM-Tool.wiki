@@ -19,7 +19,7 @@ Diese Liste ist ein kleiner Auszug der tatsächlich verfügbaren Makros im SCM T
 + [VL10A ‐ Aufträge beliefern](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#vl10a)<br/>
 + [Haftbarhaltung ‐ nach erfolgtem Transportschaden](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#haftbarhaltung)
 
-+ [Open Orders ‐ Brand und Lager](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool/_edit#open-orders---nach-brand-und-lager)
++ [Open Orders ‐ Brand und Lager](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#open-orders---nach-brand-und-lager)
 
 
 
