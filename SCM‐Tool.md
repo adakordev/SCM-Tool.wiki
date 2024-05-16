@@ -19,6 +19,9 @@ Diese Liste ist ein kleiner Auszug der tatsächlich verfügbaren Makros im SCM T
 + [VL10A ‐ Aufträge beliefern](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#vl10a)<br/>
 + [Haftbarhaltung ‐ nach erfolgtem Transportschaden](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#haftbarhaltung)
 
++ [Open Orders ‐ Brand und Lager](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool/_edit#open-orders---nach-brand-und-lager)
+
+
 
 ***
 <br>
@@ -269,3 +272,27 @@ Die neu erstellte Datei auf dem Desktop wird automatisch geöffnet um ggf. Ergä
 
 
 [SCM Tool ‐ Main Menu](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#main-menu)
+
+***
+<br>
+
+### Open Orders - nach Brand und Lager
+
+Wollte man z.B. eine Liste mit Aufträgen VESTEL White erstellen, welche nur Positionen mit Lager 1600 aufweisen, zog man bisher eine komplette VESTEL White Liste mit allen Lägern und „filterte“, im besten Fall per Tool Makro, nicht per Excel, auf die Lager 1600 Positionen.
+
+Wenn man z.B. Lager 1600 in diese Textbox schreibt und Open Orders startet, während im DropDown VESTEL White selektiert ist, erreicht man den gleichen Effekt. 
+
+![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/47753942-5ad0-44d9-8d34-2e56740b681a)
+
+Der Vorteil ist dabei, dass die Abfrage zum einen schneller durchgeführt wird, da weniger, tatsächlich nur die VESTEL White Lager 1600, Daten aus SAP geholt werden und zum anderen spart man sich den „Filter“ Schritt. <br><br>
+
+> [!TIP]
+> Lager in die Box schreiben und  2 Mal Enter drücken. Die Open Orders Suche startet gleich, ohne den Button mit der Maus klicken zu müssen. 
+
+<br>
+
+Gilt natürlich für alle Marken- und Lagerortkombinationen, welche sich in den jeweiligen Markenabfragen befinden. <br>
+
+> [!IMPORTANT]  
+> Wenn auf diesem Weg VESTEL White 1600 geholt und z.B. nach Artego gefiltert wird, muss klar sein, dass nicht alle Artego Positionen in die AuftragsListe geholt werden. Artego hat viele Positionen mit Lager 1220, die bei der 1600 Lager Auswahl nicht in der AuftragsListe aufgeführt werden. Zum anderen werden auch die Positionen nicht geholt, welche keinen(!) Lagerort aufweisen. Die Funktion sollte daher nur dann genutzt werden, wenn man mit den bestehenden Auftragsstrukturen vertraut ist, sowie, welche Kunden welche Lagerortkombinationen verwenden.
+
