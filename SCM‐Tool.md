@@ -1,17 +1,20 @@
 Das **SCM Tool** basiert auf VBA Code und automatisiert Arbeitsabläufe zwischen SAP Transaktionen und Excel. <br>
-Es bietet viele Funktionen, welche die täglichen Arbeitsabläufe erleichtern.
-
-Nachfolgend werden einige davon vorgestellt, welche die meisten SCM Kollegen nützlich finden könnten. <br>
-Diese Liste ist ein kleiner Auszug der tatsächlich verfügbaren Makros im SCM Tool.
-
+Es bietet viele Funktionen, welche die täglichen Arbeitsabläufe erleichtern.  <br><br>
+Vor der ersten Nutzung müssen einige Vorbereitungen getroffen werden.
 
 ### Einrichtung
 
 + [Skriptunterstützung](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#skriptunterst%C3%BCtzung) <br/>
 + [Layouts](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#layouts)
 
+<br>
 
-### Main Menu 
+Nachfolgend werden einige Funktionen vorgestellt, welche die meisten SCM Kollegen nützlich finden könnten. <br>
+Diese Liste ist ein kleiner Auszug der tatsächlich verfügbaren Makros im SCM Tool und soll den Einstieg erleichtern.
+
+<br>
+
+## Main Menu 
 
 + [Open Orders ‐ Liste mit Aufträgen aus SAP ziehen](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#open-orders)
 + [StockCheck ‐ Bestandsprüfung der Open Orders Liste](https://github.com/adakordev/SCM-Tool/wiki/SCM%E2%80%90Tool#stockcheck)<br/>
