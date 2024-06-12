@@ -257,9 +257,9 @@ Mit einem Klick auf "Haftbarhaltung" wird das Makro gestartet. Im nächsten Fens
 
 
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/09febd25-83ae-4078-be5c-df309ecb4a36)
-<br>
-Die Lieferschein-Nr. wird im zu erstellendem Beleg als Haftbarhaltung Nr. verwendet.:
 <br><br>
+Die Lieferschein-Nr. wird im zu erstellendem Beleg als Haftbarhaltung Nr. verwendet.:
+<br>
 ![grafik](https://github.com/adakordev/SCM-Tool/assets/31490758/b474b248-fb43-46d4-ba62-e512d353ff4c)
 
 
